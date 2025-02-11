@@ -12,7 +12,7 @@ EX: feature/REQ01-FUN01#001
 
 ## 4. commit message
 issue label 명: 작업 내용  
-EX)
+EX)  
 4-1. feature: 회원 등록 API 구현  
 4-2. refactor: 회원 수정 API 코드 리팩토링
 
