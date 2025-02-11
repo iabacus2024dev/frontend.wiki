@@ -28,8 +28,9 @@ Git 작업 시 일관성을 유지하기 위한 컨벤션입니다.
 ```plaintext
 feature/REQ01-FUN01#001
 ```
-![브랜치 생성](https://github.com/user-attachments/assets/7b291be6-6738-48fc-888d-e407c8212b94)  
-</br>
+![브랜치 생성](https://github.com/user-attachments/assets/7b291be6-6738-48fc-888d-e407c8212b94)   
+
+ 
 
 ## 3. Commit Message
  
@@ -44,8 +45,9 @@ feature/REQ01-FUN01#001
 feature: 회원 등록 API 구현
 refactor: 회원 수정 API 코드 리팩토링
 ```
-![커밋 메시지](https://github.com/user-attachments/assets/e34cbe26-f999-45f0-ace4-01b0179891fc)  
-</br>
+![커밋 메시지](https://github.com/user-attachments/assets/e34cbe26-f999-45f0-ace4-01b0179891fc)   
+
+ 
 
 ## 4. Pull Request 
  
