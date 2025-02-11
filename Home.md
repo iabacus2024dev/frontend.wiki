@@ -1,1 +1,1 @@
-Welcome to the frontend wiki!
+프론트엔드 위키입니다.
