@@ -1,1 +1,1 @@
-https://github.com/iabacus2024dev/frontend.wiki.git
+Git 컨벤션 가이드 → https://github.com/iabacus2024dev/frontend.wiki.git
