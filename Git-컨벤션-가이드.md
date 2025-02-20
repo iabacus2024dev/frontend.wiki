@@ -119,9 +119,11 @@ base 브랜치(main 또는 develop)와 compare 브랜치(feature-branch) 선택
 ❌ 1. git pull --rebase 사용 시 충돌 해결을 잘못하면
 git pull --rebase는 커밋을 새롭게 정렬하는 방식이라 충돌이 발생했을 때 잘못 해결하면 코드가 사라질 수도 있음.
 초보자라면 git pull --rebase 대신 git pull을 먼저 사용하는 게 좋음.
+
 ❌ 2. git reset --hard 사용 시
 git reset --hard는 현재 작업한 내용을 강제로 삭제하고 특정 커밋 상태로 되돌리는 명령어임.
 git pull 전에 reset --hard를 하면 변경사항이 날아갈 수 있음.
+
 ❌ 3. git stash를 안 하고 git pull 후 충돌 발생 시
 만약 아직 커밋하지 않은 변경 사항이 있는데 git pull을 받으면, 충돌이 발생할 가능성이 있음.
 해결 방법: git stash로 변경 사항을 임시 저장했다가 다시 적용하면 됨.
