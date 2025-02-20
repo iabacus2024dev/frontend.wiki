@@ -148,8 +148,11 @@ git push origin feature-branch
 GitHub에서 PR 생성 후 Merge
 
 🚀 추가 TIP: 안전한 pull 방법
+
 ✅ pull 받기 전에 내 변경 사항을 먼저 커밋해 두기
+
 ✅ pull 받기 전에 git stash를 사용하면 임시 저장 가능
+
 ✅ 충돌 발생 시 수동으로 해결 후 add → commit 하면 됨
 
 
